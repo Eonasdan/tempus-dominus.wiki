@@ -1,5 +1,5 @@
 ## 3.0.0
-## **Breaking changes in this update! Pay attention!!**
+**Breaking changes in this update!
 * Fix for #170, #179, #183: Changed event to `dp.-`. This should fix the double change event firing.
 * Fix for #192: `setDate` now fires `dp.change`
 * Fix for #182: Picker will **not** set the default date if the input field has a value
@@ -23,12 +23,13 @@
 * Added option `showToday`, thanks to @ruiwei. When true, picker will display a small arrow to indicate today's date.
 * Changed `startDate` to `minDate` and `endDate` to `maxDate` to make it more clear what these options do.
 
-## 2.1.32 (Hotfix)
+## Version 2
+#### 2.1.32 (Hotfix)
 
 * Fix for #151: When a bad date value or the picker is cleared, the plugin will not longer attempt to reset it back to the previous date
 * Fix for #140: `setDate` can be given `null` to force clear the picker
 
-## 2.1.30
+#### 2.1.30
 #### Important! `build.less` file name has been been changed to `bootstrap-datetimepicker-build.less` to prevent collisions
 
 * Fix for #135: `setStartDate` and `setEndDate` should now properly set.
@@ -39,7 +40,7 @@
 
 * Enhancement for #103: Increated the `z-index` of the widget
 
-## 2.1.20
+#### 2.1.20
 * Fix for #83: Changes to the picker should fire native `change` event for knockout and the like as well as `change.dp` which contains the old date and the new date
 * Fix for #78: Script has been update for breaking changes in Moment 2.4.0
 * Fix for #73: IE8 should be working now
@@ -48,14 +49,14 @@
 * Enhancement for #74 and #65: `useMinutes` and `useSeconds` are now options. Disabling seconds will hide the seconds spinner. Disabling minutes will display `00` and hide the arrows
 * Enhancement for #67: Picker will now attempt to convert all `data-OPTION` into its appropriate option
 
-## 2.1.11
+#### 2.1.11
 * Fix for #51, #60
 * Fix for #52: Picker has its own `moment` object since moment 2.4.0 has removed global reference
 * Fix for #57: New option for `useStrict`. When validating dates in `update` and `change`, the picker can use a stricter formatting validation
 * Fix for #61: Picker should now properly take formatted date. Should also have correct start of the week for locales.
 * Fix for #62: Default format will properly validate time picker only.
 
-## 2.1.5
+#### 2.1.5
 * Custom icons, such as Font Awesome, are now supported. (#49)  See [Example#9](http://eonasdan.github.io/bootstrap-datetimepicker/#example9)
 * If more then one `input-group-addon` is present use `datepickerbutton` to identify where the picker should popup from. (#48)
 * New Event: `error.dp`. Fires when Moment cannot parse the date or when the timepicker cannot change because of a `disabledDates` setting. Returns a Moment date object. The specific error can be found be using `invalidAt()`. For more information see [Moment's docs](http://momentjs.com/docs/#/parsing/is-valid/)
