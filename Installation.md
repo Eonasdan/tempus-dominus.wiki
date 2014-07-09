@@ -1,9 +1,9 @@
-* [Bower](##bower)
+* [Bower](#bower)
 * [Nuget](#Nuget)
 * [Rails](#Rails)
 * [Manual](#Manual)
 
-## [bower](http://bower.io): ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
+##[bower](http://bower.io) ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
 
 Run the following command:
 ```
