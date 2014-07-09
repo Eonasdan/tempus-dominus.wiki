@@ -1,4 +1,4 @@
-* [Bower](#bower)
+* [Bower](##bower)
 * [Nuget](#Nuget)
 * [Rails](#Rails)
 * [Manual](#Manual)
