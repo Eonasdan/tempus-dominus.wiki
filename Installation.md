@@ -1,7 +1,7 @@
-* [Bower](#bower)
-* [Nuget](#Nuget)
-* [Rails](#Rails)
-* [Manual](#Manual)
+* [Bower](#bower-)
+* [Nuget](#nuget)
+* [Rails](#rails)
+* [Manual](#manual)
 
 ##[bower](http://bower.io) ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
 
