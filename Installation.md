@@ -7,6 +7,7 @@
 5. Bootstrap CSS
 6. Bootstrap Datepicker CSS
 
+#Installation Guides
 * [Bower](#bower-)
 * [Nuget](#nuget)
 * [Rails](#rails-)
