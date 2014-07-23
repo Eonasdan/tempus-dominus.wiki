@@ -99,3 +99,6 @@ Alternatively you could include the whole bundle of bootstrap plugins from [boot
 ```html
 <link rel="stylesheet" href="/path/to/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.min.css" />
 ```
+
+Angular Wrapper
+https://gist.github.com/eugenekgn/f00c4d764430642dca4b
