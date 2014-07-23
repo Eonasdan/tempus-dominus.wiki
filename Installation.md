@@ -100,5 +100,5 @@ Using CSS (default color palette)
 <link rel="stylesheet" href="/path/to/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.min.css" />
 ```
 
-#### Angular Wrapper
+## Angular Wrapper
 Follow the link [here](https://gist.github.com/eugenekgn/f00c4d764430642dca4b)
