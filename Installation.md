@@ -95,10 +95,10 @@ Alternatively you could include the whole bundle of bootstrap plugins from [boot
 // [...] your custom styles and variables
 ```
 
-#### Using CSS (default color palette)
+Using CSS (default color palette)
 ```html
 <link rel="stylesheet" href="/path/to/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.min.css" />
 ```
 
-Angular Wrapper
-https://gist.github.com/eugenekgn/f00c4d764430642dca4b
+#### Angular Wrapper
+Follow the link [here](https://gist.github.com/eugenekgn/f00c4d764430642dca4b)
