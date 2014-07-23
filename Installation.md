@@ -11,7 +11,7 @@
 * [Bower](#bower-)
 * [Nuget](#nuget)
 * [Rails](#rails-)
-* [Angular](#angular-)
+* [Angular](#angular-wrapper)
 * [Manual](#manual)
 
 ##[bower](http://bower.io) ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
