@@ -11,6 +11,7 @@
 * [Bower](#bower-)
 * [Nuget](#nuget)
 * [Rails](#rails-)
+* [Angular](#angular-)
 * [Manual](#manual)
 
 ##[bower](http://bower.io) ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
@@ -69,6 +70,9 @@ Read the rest of the install instructions @
 [TrevorS/bootstrap3-datetimepicker-rails](https://github.com/TrevorS/bootstrap3-datetimepicker-rails)
 
 
+## Angular Wrapper
+Follow the link [here](https://gist.github.com/eugenekgn/f00c4d764430642dca4b)
+
 ## Manual
 
 ### Acquire  [Moment.js](https://github.com/moment/moment)
@@ -99,6 +103,3 @@ Using CSS (default color palette)
 ```html
 <link rel="stylesheet" href="/path/to/bootstrap-datetimepicker/build/css/bootstrap-datetimepicker.min.css" />
 ```
-
-## Angular Wrapper
-Follow the link [here](https://gist.github.com/eugenekgn/f00c4d764430642dca4b)
