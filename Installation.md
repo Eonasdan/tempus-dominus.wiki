@@ -12,7 +12,7 @@
 * [Nuget](#nuget)
 * [Rails](#rails-)
 * [Angular](#angular-wrapper)
-* [Meteor.js](#meteor.js)
+* [Meteor.js](#meteorjs)
 * [Manual](#manual)
 
 ##[bower](http://bower.io) ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
