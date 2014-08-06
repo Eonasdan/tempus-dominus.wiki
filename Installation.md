@@ -60,7 +60,7 @@ PM> Install-Package Bootstrap.v3.Datetimepicker.CSS
 </head>
 ```
 
-## [Rails](http://rubygems.org/gems/bootstrap3-datetimepicker-rails) ![Gem Version](https://badge.fury.io/rb/bootstrap3-datetimepicker-rails.png)
+## [Rails:](http://rubygems.org/gems/bootstrap3-datetimepicker-rails) ![Gem Version](https://badge.fury.io/rb/bootstrap3-datetimepicker-rails.png)
 
 Add the following to your `Gemfile`:
 ```ruby
