@@ -63,9 +63,9 @@ PM> Install-Package Bootstrap.v3.Datetimepicker.CSS
 ## [Rails](http://rubygems.org/gems/bootstrap3-datetimepicker-rails) ![Gem Version](https://badge.fury.io/rb/bootstrap3-datetimepicker-rails.png)
 
 Add the following to your `Gemfile`:
-```
-gem 'momentjs-rails', '~> 2.8.1'
-gem 'bootstrap3-datetimepicker-rails', '~> 3.0.0'
+```ruby
+gem 'momentjs-rails', '>= 2.8.1'
+gem 'bootstrap3-datetimepicker-rails', '~> 3.0.2'
 ```
 Read the rest of the install instructions @ 
 [TrevorS/bootstrap3-datetimepicker-rails](https://github.com/TrevorS/bootstrap3-datetimepicker-rails)
