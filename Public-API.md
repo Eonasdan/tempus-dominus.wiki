@@ -1,5 +1,5 @@
 # Public API
-**NOTE:** This guide refers to v4 of component which is currently in beta stage
+**NOTE:** This guide refers to v4 of the component which is currently in beta stage
 
 ## Functions
 
