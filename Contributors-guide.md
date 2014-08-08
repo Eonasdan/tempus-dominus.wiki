@@ -1,7 +1,7 @@
 # Contributors guide
 This guide is aimed to contributors wishing to understand the internals of the code in order to change/evolve the component. 
 
-**Note: this guide refers to version 4 which is currently in beta and will be updated as we progress
+**Note:** this guide refers to **version 4** which is currently in beta and will be updated as we progress
 
 ## Introduction
 This component consists actually of 2 subcomponent UI widgets one for the date and one for the time selection process. The developers can configure which of those are needed and also the granularity that the component will allow the users to select a date/time. Developers also choose the format that the selected datetime will be displayed in the input field.
@@ -27,3 +27,46 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 * ```viewMode``` - Hold the state of the current viewMode for the DatePicker subcomponent
 * ```actions``` - An object containing all the functions that can be called when the users clicks on the widget
 * ```datePickerModes``` - An array of objects with configuration parameters for the different views of the DatePicker subcomponent
+
+### Private functions
+#### Widget related
+* ```getDatePickerTemplate()```
+* ```getTimePickerTemplate()```
+* ```getTemplate()```
+* ```place()```
+* ```updateMonths()```
+* ```updateYears()```
+* ```fillDate()```
+* ```fillHours()```
+* ```fillMinutes()```
+* ```fillSeconds()```
+* ```fillTime()```
+* ```update()```
+* ```fillDow()```
+* ```fillMonths()```
+* ```createWidget()```
+* ```showMode(dir)```
+
+#### Events related
+* ```notifyEvent(e)```
+* ```stopEvent(e)```
+* ```doAction(e)```
+* ```keydown(e)```
+* ```change(e)```
+* ```attachDatePickerEvents()```
+* ```detachDatePickerEvents()```
+* ```attachDatePickerGlobalEvents()```
+* ```detachDatePickerGlobalEvents()```
+
+#### Model related
+* ```setValue(targetMoment, dontNotify)```
+
+#### Utilities
+* ```indexGivenDates (givenDatesArray)```
+* ```isInEnableDates(date)```
+* ```isInDisableDates(date)```
+* ```dataToOptions()```
+* ```isInFixed()```
+* ```padLeft(string)```
+* ```init()```
+
