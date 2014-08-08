@@ -29,36 +29,36 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 ### Private functions
 #### Widget related
-* ```getDatePickerTemplate()```
-* ```getTimePickerTemplate()```
-* ```getTemplate()```
-* ```place()```
-* ```updateMonths()```
-* ```updateYears()```
-* ```fillDate()```
-* ```fillHours()```
-* ```fillMinutes()```
-* ```fillSeconds()```
-* ```fillTime()```
-* ```update()```
-* ```fillDow()```
-* ```fillMonths()```
-* ```createWidget()```
-* ```showMode(dir)```
+* ```getDatePickerTemplate()``` - returns a string containing the html code for the date picker subcomponent
+* ```getTimePickerTemplate()``` - returns a string containing the html code for the time picker subcomponent
+* ```getTemplate()``` - returns a string with containing the html code for all the DateTimePicker component
+* ```place()``` - handles the placement of the widget's dropdown
+* ```updateMonths()``` - updates the html subpage related to the months for Date picker view
+* ```updateYears()``` - updates the html subpage related to the years for Date picker view
+* ```fillDate()``` - updates the html subpage related to the days for Date picker view
+* ```fillHours()``` - Creates the hours spans for the hours subview of the Time subcomponent
+* ```fillMinutes()``` - Creates the minutes spans for the hours subview of the Time subcomponent
+* ```fillSeconds()``` - Creates the seconds spans for the hours subview of the Time subcomponent
+* ```fillTime()``` - Creates the main subview of the Time subcomponent
+* ```update()``` - updates the UI of part of the widget
+* ```fillDow()``` - Creates the day names in the days subview on the Date subcomponent
+* ```fillMonths()``` - Creates the month spans for the months subview of the Date subcomponent
+* ```createWidget()``` - creates the UI widget
+* ```showMode(dir)``` - toggles between the various subpage related views of the DateTimePicker
 
 #### Events related
-* ```notifyEvent(e)```
-* ```stopEvent(e)```
-* ```doAction(e)```
-* ```keydown(e)```
-* ```change(e)```
-* ```attachDatePickerEvents()```
-* ```detachDatePickerEvents()```
-* ```attachDatePickerGlobalEvents()```
+* ```notifyEvent(e)``` - Use this function when you want to send en event to listener this could be used as a filter later
+* ```stopEvent(e)``` - Shortcut for stopping propagation of events
+* ```doAction(e)``` - Proxy function to call all the UI related click events
+* ```keydown(e)``` - Function to trap 
+* ```change(e)``` - Listener function to track change events occuring on the ```input``` dom element the component is attached to
+* ```attachDatePickerEvents()``` - Attaches listeners on the components widget
+* ```detachDatePickerEvents()``` - Detaches listeners on the components widget
+* ```attachDatePickerGlobalEvents()``` - 
 * ```detachDatePickerGlobalEvents()```
 
 #### Model related
-* ```setValue(targetMoment, dontNotify)```
+* ```setValue(targetMoment, dontNotify)``` - Sets the model value of the component takes a moment object and optionally a flag if you don't want to send a change event. An error event will be emmited if the targetMoment does not pass the configured validations
 
 #### Utilities
 * ```indexGivenDates (givenDatesArray)```
