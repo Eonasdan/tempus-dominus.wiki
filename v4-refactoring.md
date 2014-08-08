@@ -1,12 +1,21 @@
 ### Changes to v3 code
+
 * Define a public API and hide rest of functions, variables (not completed yet)
+
 * Refactor all UI click functions and put them as functions in the actions array private variable
+
 * Refactor template building process to seperate functions according to what they do
+
 * Remove some styles that where hardcoded in the javascript code
+
 * Replace previous - next buttons with configurable icons
-* Refactor all code that changes the picker.date to change it through the setValue function to allow one place for validation login (min/max/weekdaysenabled etc) and also one place for calling change events
+
+* Refactor all code that changes the picker.date to change it through the setValue function to allow one place for validation logic (min/max/weekdaysenabled etc) and also one place for calling change events
+
 * Embedded #402 all data-date variables are more readable and also identically named with the ones in the configuration object
+
 * The code includes all fixes up to v.3.0.3
+
 * Added toggle functionality through the public API
 
  
