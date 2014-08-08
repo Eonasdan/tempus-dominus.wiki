@@ -2,98 +2,97 @@
 **NOTE:** This guide refers to v4 of component which is currently in beta stage
 
 ## Functions
-destroy = function ()
+###destroy()
 ----------------------
 Destroys the widget and removes all attached event listeners
 
-toggle = function ()
+### toggle()
 ---------------------
 Toggles the visibility of the widget
 
-show = function ()
+### show()
 -------------------
 Shows the widget
 
-hide = function ()
+### hide()
 -------------------
 Hides the widget
 
-disable = function ()
-----------------------
+### disable
+-------------------
 disables the input field the component is attached
 
-enable = function ()
+### enable()
 ---------------------
 enables the input field the component is attached
 
-getDate = function ()
+### getDate()
 ----------------------
-Return the components model current date
+Return the components model current date, always a ```moment``` object or ```null``` if not set.
 
-setDate = function (date)
+### setDate(date)
 --------------------------
 Sets the components model current date
 
-setFormat = function (format)
+###setFormat(format)
 ------------------------------
 Sets the components model format
 
-getFormat = function ()
+### getFormat()
 ------------------------
 Gets the components model format
 
-setDisabledDates = function (dates)
+### setDisabledDates(dates)
 ------------------------------------
 Sets the components model format
 
-setEnabledDates = function (dates)
+### setEnabledDates(dates)
 -----------------------------------
-Set the components enabled dates. Takes an array of (string, Date, moment) objects
+Set the components enabled dates. Takes an array of (```string```, ```Date```, ```moment```) objects
 
-getDisabledDates = function ()
-setDisabledDates = function (disabledDates)
-
-setMaxDate = function (date)
-setMinDate = function (date)
-setDaysOfWeekDisabled = function (daysOfWeek)
-getDaysOfWeekDisabled = function ()
-getLanguage = function ()
-setLanguage = function (language)
-getPickDate = function ()
-setPickDate = function (pickDate)
-getPickTime = function ()
-setPickTime = function (pickTime)
-getUseMinutes = function ()
-setUseMinutes = function (useMinutes)
-getUseSeconds = function ()
-setUseSeconds = function (useSeconds)
-getUseCurrent = function ()
-setUseCurrent = function (useCurrent)
-getMinuteStepping = function ()
-setMinuteStepping = function (minuteStepping)
-getMinDate = function ()
-getMaxDate = function ()
-getShowToday = function ()
-setShowToday = function (showToday)
-getCollapse = function ()
-setCollapse = function (collapse)
-getDefaultDate = function ()
-setDefaultDate = function (defaultDate)
-getEnabledDates = function ()
-setEnabledDates = function (enabledDates)
-getIcons = function ()
-setIcons = function (icons)
-getUseStrict = function ()
-setUseStrict = function (useStrict)
-getDirection = function ()
-setDirection = function (direction)
-getSideBySide = function ()
-setSideBySide = function (sideBySide)
-getDaysOfWeekDisabled = function ()
-setDaysOfWeekDisabled = function (daysOfWeekDisabled)
-getWidgetParent = function ()
-setWidgetParent = function (widgetParent)
-getMinViewMode = function ()
-setMinViewMode = function (newMinViewMode)
-getViewMode = function ()
-setViewMode = function (newViewMode)
+### getDisabledDates()
+### setDisabledDates(disabledDates)
+### setMaxDate(date)
+### setMinDate(date)
+### setDaysOfWeekDisabled(daysOfWeek)
+### getDaysOfWeekDisabled()
+### getLanguage()
+### setLanguage(language)
+### getPickDate()
+### setPickDate(pickDate)
+### getPickTime()
+### setPickTime(pickTime)
+### getUseMinutes()
+### setUseMinutes(useMinutes)
+### getUseSeconds()
+### setUseSeconds(useSeconds)
+### getUseCurrent()
+### setUseCurrent(useCurrent)
+### getMinuteStepping()
+### setMinuteStepping(minuteStepping)
+### getMinDate()
+### getMaxDate()
+### getShowToday()
+### setShowToday(showToday)
+### getCollapse()
+### setCollapse(collapse)
+### getDefaultDate()
+### setDefaultDate(defaultDate)
+### getEnabledDates()
+### setEnabledDates(enabledDates)
+### getIcons()
+### setIcons(icons)
+### getUseStrict()
+### setUseStrict(useStrict)
+### getDirection()
+### setDirection(direction)
+### getSideBySide()
+### setSideBySide(sideBySide)
+### getDaysOfWeekDisabled()
+### setDaysOfWeekDisabled(daysOfWeekDisabled)
+### getWidgetParent()
+### setWidgetParent(widgetParent)
+### getMinViewMode()
+### setMinViewMode(newMinViewMode)
+### getViewMode()
+### setViewMode(newViewMode)
