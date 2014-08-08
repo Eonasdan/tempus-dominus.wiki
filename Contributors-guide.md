@@ -14,61 +14,112 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 * ```picker``` - Reference pointer to the created instance
 
 * ```date``` - Holds the moment object for the model value of the component. Please don't directly manipulate this variable unless you **REALLY** know what you are doing. Use ```setValue()``` function to set it. It handles all component logic for updating the model value
+
 * ```viewDate``` - Holds the currently selected value that the user has selected through the widget. This is not the model value this is the view value. Changing this usually requires a subsequent call to ```update()``` function
+
 * ```options``` - Holds an object with the curently set options for the specific instance of the component. Don't directly change the properties of that object use the public API methods instead. DO NOT expose this object or its properties outside of the component.
+
 * ```icon``` - Holds a reference to the icon element on the DOM for the widget or false if the element is a simple input field
+
 * ```localeData``` - Holds a reference to the moment.js localeData for the currently set locale of the component. Use this to retrieve locale specific values
+
 * ```element``` - Holds the DOM element this instance is attached to
+
 * ```input``` - Hold the DOM input element this instance is attached to
+
 * ```unset``` - A boolean variable that holds if the component's model has a value or not
+
 * ```component``` - Holds a reference to the .input-group DOM element that the widget is attached or false if it is attached directly on an input field
+
 * ```use24hours``` - Holds whether the component uses 24 hours format or not. This is initialized on the ```init()``` function
+
 * ```id``` - A unique Number for each component's instance
+
 * ```minViewMode``` - Holds the Numeric equivelant of the options.minViewMode parameter
+
 * ```widget``` - Holds a reference to the DOM element containing the widget
+
 * ```viewMode``` - Hold the state of the current viewMode for the DatePicker subcomponent
+
 * ```actions``` - An object containing all the functions that can be called when the users clicks on the widget
+
 * ```datePickerModes``` - An array of objects with configuration parameters for the different views of the DatePicker subcomponent
 
 ### Private functions
+
 #### Widget related
+
 * ```getDatePickerTemplate()``` - returns a string containing the html code for the date picker subcomponent
+
 * ```getTimePickerTemplate()``` - returns a string containing the html code for the time picker subcomponent
+
 * ```getTemplate()``` - returns a string with containing the html code for all the DateTimePicker component
+
 * ```place()``` - handles the placement of the widget's dropdown
+
 * ```updateMonths()``` - updates the html subpage related to the months for Date picker view
+
 * ```updateYears()``` - updates the html subpage related to the years for Date picker view
+
 * ```fillDate()``` - updates the html subpage related to the days for Date picker view
+
 * ```fillHours()``` - Creates the hours spans for the hours subview of the Time subcomponent
+
 * ```fillMinutes()``` - Creates the minutes spans for the hours subview of the Time subcomponent
+
 * ```fillSeconds()``` - Creates the seconds spans for the hours subview of the Time subcomponent
+
 * ```fillTime()``` - Creates the main subview of the Time subcomponent
+
 * ```update()``` - updates the UI of part of the widget
+
 * ```fillDow()``` - Creates the day names in the days subview on the Date subcomponent
+
 * ```fillMonths()``` - Creates the month spans for the months subview of the Date subcomponent
+
 * ```createWidget()``` - creates the UI widget
+
 * ```showMode(dir)``` - toggles between the various subpage related views of the DateTimePicker
 
+
 #### Events related
+
 * ```notifyEvent(e)``` - Use this function when you want to send en event to listener this could be used as a filter later
+
 * ```stopEvent(e)``` - Shortcut for stopping propagation of events
+
 * ```doAction(e)``` - Proxy function to call all the UI related click events
+
 * ```keydown(e)``` - Function to trap 
+
 * ```change(e)``` - Listener function to track change events occuring on the ```input``` dom element the component is attached to
+
 * ```attachDatePickerEvents()``` - Attaches listeners on the components widget
+
 * ```detachDatePickerEvents()``` - Detaches listeners on the components widget
+
 * ```attachDatePickerGlobalEvents()``` - 
+
 * ```detachDatePickerGlobalEvents()```
 
+
 #### Model related
+
 * ```setValue(targetMoment, dontNotify)``` - Sets the model value of the component takes a moment object and optionally a flag if you don't want to send a change event. An error event will be emmited if the targetMoment does not pass the configured validations
 
-#### Utilities
-* ```indexGivenDates (givenDatesArray)```
-* ```isInEnableDates(date)```
-* ```isInDisableDates(date)```
-* ```dataToOptions()```
-* ```isInFixed()```
-* ```padLeft(string)```
-* ```init()```
 
+#### Utilities
+
+* ```indexGivenDates (givenDatesArray)```
+
+* ```isInEnableDates(date)```
+
+* ```isInDisableDates(date)```
+
+* ```dataToOptions()```
+
+* ```isInFixed()```
+
+* ```padLeft(string)```
+
+* ```init()```
