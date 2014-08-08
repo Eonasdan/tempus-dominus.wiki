@@ -98,9 +98,9 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 * ```detachDatePickerEvents()``` - Detaches listeners on the components widget
 
-* ```attachDatePickerGlobalEvents()``` - 
+* ```attachDatePickerGlobalEvents()``` - Attach listeners on the DOM mainly for closing the widget when the user clicks outside it
 
-* ```detachDatePickerGlobalEvents()```
+* ```detachDatePickerGlobalEvents()``` - Detach listeners from the DOM attached from ```attachDatePickerGlobalEvents()```
 
 
 #### Model related
@@ -110,16 +110,16 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 #### Utilities
 
-* ```indexGivenDates (givenDatesArray)```
+* ```indexGivenDates (givenDatesArray)``` - Function that takes the array from setEnabledDates and setDisabledDates public functions and stores them in a format to enable quick lookup
 
-* ```isInEnableDates(date)```
+* ```isInEnableDates(date)``` - Checks whether if the given moment object exists in the enabledDates array
 
-* ```isInDisableDates(date)```
+* ```isInDisableDates(date)``` - Checks whether if the given moment object exists in the disabledDates array
 
-* ```dataToOptions()```
+* ```dataToOptions()``` - Parses data-date-* options set on the input dom element the component is attached to
 
-* ```isInFixed()```
+* ```isInFixed()``` - 
 
-* ```padLeft(string)```
+* ```padLeft(string)``` - 
 
-* ```init()```
+* ```init()``` - Initializes the component. Currently called when the component instance is created
