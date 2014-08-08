@@ -1,4 +1,3 @@
-# Contributors guide
 This guide is aimed to contributors wishing to understand the internals of the code in order to change/evolve the component. 
 
 **Note:** this guide refers to **version 4** which is currently in beta and will be updated as we progress
