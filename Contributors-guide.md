@@ -8,8 +8,11 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 ## Code
 ### Private variables
+
 * ```defaults``` - This variable holds the default options object
+
 * ```picker``` - Reference pointer to the created instance
+
 * ```date``` - Holds the moment object for the model value of the component. Please don't directly manipulate this variable unless you **REALLY** know what you are doing. Use ```setValue()``` function to set it. It handles all component logic for updating the model value
 * ```viewDate``` - Holds the currently selected value that the user has selected through the widget. This is not the model value this is the view value. Changing this usually requires a subsequent call to ```update()``` function
 * ```options``` - Holds an object with the curently set options for the specific instance of the component. Don't directly change the properties of that object use the public API methods instead. DO NOT expose this object or its properties outside of the component.
