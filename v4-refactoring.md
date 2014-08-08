@@ -1,4 +1,4 @@
-# Changes to v3 code
+### Changes to v3 code
 * Define a public API and hide rest of functions, variables (not completed yet)
 * Refactor all UI click functions and put them as functions in the actions array private variable
 * Refactor template building process to seperate functions according to what they do
