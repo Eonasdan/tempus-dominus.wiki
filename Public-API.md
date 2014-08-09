@@ -47,7 +47,7 @@ Returns the component's model current date, a ```moment``` object or ```null``` 
 
 ### setDate(newDate)
 
-Takes a newDate ```string, Date, moment, null``` parameter and sets the components model current moment to it. Passing a ```null``` value unsets the components model current moment. Parsing of the newDate parameter is made using moment library with the ```options.forma```t and ```options.useStrict``` components configuration.
+Takes a newDate ```string, Date, moment, null``` parameter and sets the components model current moment to it. Passing a ```null``` value unsets the components model current moment. Parsing of the newDate parameter is made using moment library with the ```options.format``` and ```options.useStrict``` components configuration.
 
 **Note:** If you pass a moment object in newDate that has a different locale from the components set language the locale of the moment object will be switched to match the components set language.
 
@@ -69,19 +69,23 @@ Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```str
 
 ### getFormat()
 
-Gets the components model format
+Returns the component's format ```string```
 
 ----------------------
 
 ### setDisabledDates(dates)
 
-Sets the components model format
+Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values and disallows the user to select those days. Setting this takes precedence over ```options.minDate```, ```options.maxDate``` configuration. Also calling this function removes the configuration of options.enabledDates if such exist.
+
+**Note:** These values are matched with ```Day``` granularity.
 
 ----------------------
 
 ### setEnabledDates(dates)
 
-Set the components enabled dates. Takes an array of (```string```, ```Date```, ```moment```) objects
+Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values and allows the user to select only from those days. Setting this takes precedence over ```options.minDate```, ```options.maxDate``` configuration. Also calling this function removes the configuration of options.disabledDates if such exist.
+
+**Note:** These values are matched with ```Day``` granularity.
 
 ----------------------
 
