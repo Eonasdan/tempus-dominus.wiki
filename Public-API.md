@@ -42,9 +42,9 @@ Hides the widget
 
 ----------------------
 
-### disable
+### disable()
 
-Disables the input field the component is attached by adding a ```disabled="true"``` attribute to it. If the widget was shown before that call it is hidden.
+Disables the input field, the component is attached to, by adding a ```disabled="true"``` attribute to it. If the widget was visible before that call it is hidden.
 
 #### Emits
 
@@ -54,7 +54,7 @@ Disables the input field the component is attached by adding a ```disabled="true
 
 ### enable()
 
-enables the input field the component is attached
+Enables the input field, the component is attached to, by removing ```disabled``` attribute from it.
 
 ----------------------
 
@@ -80,15 +80,17 @@ Takes a newDate ```string, Date, moment, null``` parameter and sets the componen
 
 ----------------------
 
-###setFormat(format)
+### setFormat(format)
 
-Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components date format.
+Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input string either from the input attibute or the ```setDate()``` function.
+
+**Note:** this is also used to determine if the TimePicker sub component will display the hours in 12 or 24 format.
 
 ----------------------
 
 ### getFormat()
 
-Returns the component's format ```string```
+Returns the component's ```options.format``` ```string```
 
 ----------------------
 
@@ -110,9 +112,13 @@ Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values an
 
 ### getDisabledDates()
 
+Returns an array with the currently set disabled dates on the component.
+
 ----------------------
 
-### setDisabledDates(disabledDates)
+### getEnabledDates()
+
+Returns an array with the currently set enabled dates on the component.
 
 ----------------------
 
@@ -154,9 +160,13 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ### setDaysOfWeekDisabled(daysOfWeek)
 
+Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user to select weekdays that exist in this array. This has lower priority over the ```options.minDate```, ```options.maxDate```, ```datesDisabled``` and ```datesEnabled``` configuration settings.
+
 ----------------------
 
 ### getDaysOfWeekDisabled()
+
+Returns an array with the ```options.daysOfWeekDisabled``` configuration setting of the component.
 
 ----------------------
 
@@ -172,7 +182,7 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### setPickDate(pickDate)
+### setPickDate(boolean)
 
 ----------------------
 
@@ -180,7 +190,7 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### setPickTime(pickTime)
+### setPickTime(boolean)
 
 ----------------------
 
@@ -188,7 +198,7 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### setUseMinutes(useMinutes)
+### setUseMinutes(boolean)
 
 ----------------------
 
@@ -196,7 +206,7 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### setUseSeconds(useSeconds)
+### setUseSeconds(boolean)
 
 ----------------------
 
@@ -204,7 +214,7 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### setUseCurrent(useCurrent)
+### setUseCurrent(boolean or string)
 
 ----------------------
 
@@ -212,15 +222,19 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### setMinuteStepping(minuteStepping)
+### setMinuteStepping(number)
 
 ----------------------
 
 ### getMinDate()
 
+Returns the currently set moment of the ```options.minDate``` or ```false``` if not set
+
 ----------------------
 
 ### getMaxDate()
+
+Returns the currently set moment of the ```options.maxDate``` or ```false``` if not set
 
 ----------------------
 
@@ -245,14 +259,6 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 ----------------------
 
 ### setDefaultDate(defaultDate)
-
-----------------------
-
-### getEnabledDates()
-
-----------------------
-
-### setEnabledDates(enabledDates)
 
 ----------------------
 
@@ -285,14 +291,6 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 ----------------------
 
 ### setSideBySide(sideBySide)
-
-----------------------
-
-### getDaysOfWeekDisabled()
-
-----------------------
-
-### setDaysOfWeekDisabled(daysOfWeekDisabled)
 
 ----------------------
 
