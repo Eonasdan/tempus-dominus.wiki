@@ -45,9 +45,19 @@ Return the components model current date, a ```moment``` object or ```null``` if
 
 ----------------------
 
-### setDate(date)
+### setDate(newDate)
 
-Sets the components model current date
+Takes a newDate ```string, Date, moment, null``` parameter and sets the components model current moment to it. Passing a ```null``` value unsets the components model current moment. Parsing of the newDate parameter is made using moment library with the ```options.forma```t and ```options.useStrict``` components configuration.
+
+**Note:** If you pass a moment object in newDate that has a different locale from the components set language the locale of the moment object will be switched to match the components set language.
+
+#### Throws
+
+* ```TypeError``` - in case the ```newDate``` cannot be parsed
+
+#### Emits
+
+* ```dp.change``` - In case ```newDate``` is different from current moment
 
 ----------------------
 
