@@ -18,4 +18,5 @@
 
 * Added toggle functionality through the public API
 
+* Refactored set function to be included in the setValue function
  
