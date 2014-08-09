@@ -91,8 +91,8 @@ Takes a maxDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 #### Throws
 
-* TypeError - if date parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
-* TypeError - if date parameter is before ```options.minDate```
+* TypeError - if maxDate parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
+* TypeError - if maxDate parameter is before ```options.minDate```
 
 #### Emits
 
@@ -108,8 +108,8 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 #### Throws
 
-* TypeError - if date parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
-* TypeError - if date parameter is after ```options.maxDate```
+* TypeError - if minDate parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
+* TypeError - if minDate parameter is after ```options.maxDate```
 
 #### Emits
 
