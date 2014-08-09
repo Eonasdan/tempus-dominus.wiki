@@ -20,6 +20,8 @@ Shows or hides the widget
 
 * ```dp.show``` - if the widget is show after the toggle call
 
+* ```dp.change``` - if the widget is opened for the first time and the input element is empty and ```options.useCurrent != false```
+
 ----------------------
 
 ### show()
@@ -46,7 +48,7 @@ Hides the widget
 
 ### disable()
 
-Disables the input field, the component is attached to, by adding a ```disabled="true"``` attribute to it. If the widget was visible before that call it is hidden.
+Disables the input element, the component is attached to, by adding a ```disabled="true"``` attribute to it. If the widget was visible before that call it is hidden.
 
 #### Emits
 
@@ -56,7 +58,7 @@ Disables the input field, the component is attached to, by adding a ```disabled=
 
 ### enable()
 
-Enables the input field, the component is attached to, by removing ```disabled``` attribute from it.
+Enables the input element, the component is attached to, by removing ```disabled``` attribute from it.
 
 ----------------------
 
@@ -84,9 +86,9 @@ Returns the component's model current date, a ```moment``` object or ```null``` 
 
 ### setFormat(format)
 
-Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input string either from the input element the component is attached to or the ```setDate()``` function.
+Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input strings either from the input element the component is attached to or the ```setDate()``` function.
 
-**Note:** this is also used to determine if the TimePicker sub component will display the hours in 12 or 24 format.
+**Note:** this is also used to determine if the TimePicker sub component will display the hours in 12 or 24 format. (if 'a' exists in the passed string then a 12 hour mode is set)
 
 ----------------------
 
@@ -138,7 +140,9 @@ Takes a maxDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 #### Emits
 
-* ```dp.change``` - if the new maxDate is after currently selected moment
+* ```dp.change``` - if the new maxDate is after currently selected moment  (waiting for #472 to close in order to finalize this part)
+
+* ```dp.error``` - if the new maxDate is after currently selected moment  (waiting for #472 to close in order to finalize this part)
 
 ----------------------
 
@@ -162,7 +166,9 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 #### Emits
 
-* ```dp.change``` - if the new minDate is after currently selected moment
+* ```dp.change``` - if the new minDate is after currently selected moment (waiting for #472 to close in order to finalize this part)
+
+* ```dp.error``` - if the new minDate is after currently selected moment (waiting for #472 to close in order to finalize this part)
 
 ----------------------
 
@@ -175,6 +181,12 @@ Returns the currently set moment of the ```options.minDate``` or ```false``` if 
 ### setDaysOfWeekDisabled(daysOfWeek)
 
 Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user to select weekdays that exist in this array. This has lower priority over the ```options.minDate```, ```options.maxDate```, ```options.disabledDates``` and ```options.enabledDates``` configuration settings.
+
+#### Emits
+
+* ```dp.change``` - if the currently selected moment falls in the values passed on the daysOfWeek parameter. (waiting for #472 to close in order to finalize this part)
+
+* ```dp.error``` - if the currently selected moment falls in the values passed on the daysOfWeek parameter. (waiting for #472 to close in order to finalize this part)
 
 ----------------------
 
