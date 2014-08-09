@@ -93,8 +93,8 @@ Takes a date ```string, Date, moment, boolean:false``` parameter and disallows t
 
 #### Throws
 
-* TypeError - if the date parameter cannot be parsed using the option.format and option.useStrict configuration settings
-* TypeError - if the date parameter is after options.maxDate
+* TypeError - if date parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
+* TypeError - if date parameter is after ```options.maxDate```
 
 
 ----------------------
