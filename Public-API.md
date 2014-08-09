@@ -12,7 +12,13 @@ Destroys the widget and removes all attached event listeners
 
 ### toggle()
 
-Toggles the visibility of the widget
+Shows or hides the widget
+
+#### Emits
+
+* ```dp.hide``` if the widget is hidden after the toggle call
+
+* ```dp.show``` if the widget is show after the toggle call
 
 ----------------------
 
