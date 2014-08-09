@@ -122,6 +122,6 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 * ```padLeft(string)``` - 
 
-* ```parseInputDate(date)``` - Parses a date parameter with moment using the components options.format and options.useStrict. It return a moment object of false if parsedMoment#isValid() returns false. Use this to parse date inputs from outside the component (public API calls).
+* ```parseInputDate(date)``` - Parses a date parameter with moment using the component's ```options.format``` and ```options.useStrict```. It return a ```moment``` object or false if ```parsedMoment#isValid()``` returns ```false```. Use this to parse date inputs from outside the component (public API calls).
 
 * ```init()``` - Initializes the component. Currently called when the component instance is created
