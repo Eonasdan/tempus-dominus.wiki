@@ -1,4 +1,5 @@
 **Status of this document**: DRAFT
+
 **NOTE:** This guide refers to v4 of the component which is currently in beta stage
 
 ## Functions
