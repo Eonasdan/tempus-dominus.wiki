@@ -89,6 +89,14 @@ Set the components enabled dates. Takes an array of (```string```, ```Date```, `
 
 ### setMinDate(date)
 
+Takes a date ```string, Date, moment, boolean:false``` parameter and disallows the user to select a moment that is before that moment. If a ```boolean:false``` value is passed the ```options.minDate``` parameter is cleared and there is no restriction to the miminum moment the user can select.
+
+#### Throws
+
+* TypeError - if the date parameter cannot be parsed using the option.format and option.useStrict configuration settings
+* TypeError - if the date parameter is after options.maxDate
+
+
 ----------------------
 
 ### setDaysOfWeekDisabled(daysOfWeek)
