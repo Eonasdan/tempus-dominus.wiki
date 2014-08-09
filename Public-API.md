@@ -84,7 +84,7 @@ Returns the component's model current date, a ```moment``` object or ```null``` 
 
 ### setFormat(format)
 
-Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input string either from the input attibute or the ```setDate()``` function.
+Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input string either from the input element the component is attached to or the ```setDate()``` function.
 
 **Note:** this is also used to determine if the TimePicker sub component will display the hours in 12 or 24 format.
 
