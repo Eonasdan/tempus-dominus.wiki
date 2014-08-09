@@ -41,7 +41,7 @@ enables the input field the component is attached
 
 ### getDate()
 
-Return the components model current date, a ```moment``` object or ```null``` if not set.
+Returns the component's model current date, a ```moment``` object or ```null``` if not set.
 
 ----------------------
 
@@ -63,7 +63,7 @@ Takes a newDate ```string, Date, moment, null``` parameter and sets the componen
 
 ###setFormat(format)
 
-Sets the components model format
+Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components date format.
 
 ----------------------
 
