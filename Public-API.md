@@ -29,6 +29,7 @@ Shows the widget
 #### Emits
 
 * ```dp.show``` - if the widget was hidden before that call
+
 * ```dp.change``` - if the widget is opened for the first time and the useCurrent is set to true or to a granularity value and the input element the component is attached to has an empty value
 
 ----------------------
