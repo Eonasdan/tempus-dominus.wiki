@@ -85,6 +85,13 @@ Set the components enabled dates. Takes an array of (```string```, ```Date```, `
 
 ### setMaxDate(date)
 
+Takes a date ```string, Date, moment, boolean:false``` parameter and disallows the user to select a moment that is after that moment. If a ```boolean:false``` value is passed the ```options.maxDate``` parameter is cleared and there is no restriction to the maximum moment the user can select.
+
+#### Throws
+
+* TypeError - if date parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
+* TypeError - if date parameter is before ```options.minDate```
+
 ----------------------
 
 ### setMinDate(date)
