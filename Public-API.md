@@ -92,6 +92,7 @@ Takes a maxDate ```string, Date, moment, boolean:false``` parameter and disallow
 #### Throws
 
 * ```TypeError``` - if maxDate parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
+
 * ```TypeError``` - if maxDate parameter is before ```options.minDate```
 
 #### Emits
@@ -106,10 +107,11 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 **Note:** If the minDate parameter is after the currently selected moment the currently selected moment changes to minDate parameter
 
- #### Throws
+#### Throws
 
- * ```TypeError``` - if minDate parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
- * ```TypeError``` - if minDate parameter is after ```options.maxDate```
+* ```TypeError``` - if minDate parameter cannot be parsed using the ```options.format``` and ```options.useStrict``` configuration settings
+
+* ```TypeError``` - if minDate parameter is after ```options.maxDate```
 
 #### Emits
 
