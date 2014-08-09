@@ -160,7 +160,7 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ### setDaysOfWeekDisabled(daysOfWeek)
 
-Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user to select weekdays that exist in this array. This has lower priority over the ```options.minDate```, ```options.maxDate```, ```datesDisabled``` and ```datesEnabled``` configuration settings.
+Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user to select weekdays that exist in this array. This has lower priority over the ```options.minDate```, ```options.maxDate```, ```options.disabledDates``` and ```options.enabledDates``` configuration settings.
 
 ----------------------
 
