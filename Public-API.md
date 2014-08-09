@@ -29,6 +29,7 @@ Shows the widget
 #### Emits
 
 * ```dp.show``` - if the widget was hidden before that call
+* ```dp.change``` - if the widget is opened for the first time and the useCurrent is set to true or to a granularity value and the input element the component is attached to has an empty value
 
 ----------------------
 
@@ -58,12 +59,6 @@ Enables the input field, the component is attached to, by removing ```disabled``
 
 ----------------------
 
-### getDate()
-
-Returns the component's model current date, a ```moment``` object or ```null``` if not set.
-
-----------------------
-
 ### setDate(newDate)
 
 Takes a newDate ```string, Date, moment, null``` parameter and sets the components model current moment to it. Passing a ```null``` value unsets the components model current moment. Parsing of the newDate parameter is made using moment library with the ```options.format``` and ```options.useStrict``` components configuration.
@@ -77,6 +72,12 @@ Takes a newDate ```string, Date, moment, null``` parameter and sets the componen
 #### Emits
 
 * ```dp.change``` - In case ```newDate``` is different from current moment
+
+----------------------
+
+### getDate()
+
+Returns the component's model current date, a ```moment``` object or ```null``` if not set.
 
 ----------------------
 
@@ -102,17 +103,17 @@ Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values an
 
 ----------------------
 
+### getDisabledDates()
+
+Returns an array with the currently set disabled dates on the component.
+
+----------------------
+
 ### setEnabledDates(dates)
 
 Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values and allows the user to select only from those days. Setting this takes precedence over ```options.minDate```, ```options.maxDate``` configuration. Also calling this function removes the configuration of options.disabledDates if such exist.
 
 **Note:** These values are matched with ```Day``` granularity.
-
-----------------------
-
-### getDisabledDates()
-
-Returns an array with the currently set disabled dates on the component.
 
 ----------------------
 
@@ -140,6 +141,12 @@ Takes a maxDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
+### getMaxDate()
+
+Returns the currently set moment of the ```options.maxDate``` or ```false``` if not set
+
+----------------------
+
 ### setMinDate(minDate)
 
 Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallows the user to select a moment that is before that moment. If a ```boolean:false``` value is passed the ```options.minDate``` parameter is cleared and there is no restriction to the miminum moment the user can select. 
@@ -155,6 +162,12 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 #### Emits
 
 * ```dp.change``` - if the new minDate is after currently selected moment
+
+----------------------
+
+### getMinDate()
+
+Returns the currently set moment of the ```options.minDate``` or ```false``` if not set
 
 ----------------------
 
@@ -212,9 +225,17 @@ Returns an array with the ```options.daysOfWeekDisabled``` configuration setting
 
 ### getUseCurrent()
 
+Returns a boolean or string with the ```options.useCurrent``` option configuration
+
 ----------------------
 
 ### setUseCurrent(boolean or string)
+
+Takes a ```boolean``` or ```string```. If a boolean true is passed and the components model moment is not set (either through ```setDate``` or through a valid value on the input element the component is attached to) then the first time the user opens the datetimepicker widget the value is initialized to the current moment of the action. If a false boolean is passed then no initialization happens on the input element. You can select the granularity on the initialized moment by passing one of the following strings (```'year', 'month', 'day', 'hour', 'minute'```) in the variable.
+
+If for example you pass ```'day'``` to the ```setUseCurrent``` function and the input field is empty the first time the user opens the datetimepicker widget the input text will be initialized to the current datetime with day granularity (ie if currentTime = ```2014-08-10 13:32:33``` the input value will be initialized to ```2014-08-10 00:00:00```)
+
+**Note:** If the ```options.defaultDate``` is set or the input element the component is attached to has already a value that takes precedence and the functionality of ```useCurrent``` is not triggered!
 
 ----------------------
 
@@ -223,18 +244,6 @@ Returns an array with the ```options.daysOfWeekDisabled``` configuration setting
 ----------------------
 
 ### setMinuteStepping(number)
-
-----------------------
-
-### getMinDate()
-
-Returns the currently set moment of the ```options.minDate``` or ```false``` if not set
-
-----------------------
-
-### getMaxDate()
-
-Returns the currently set moment of the ```options.maxDate``` or ```false``` if not set
 
 ----------------------
 
