@@ -16,9 +16,9 @@ Shows or hides the widget
 
 #### Emits
 
-* ```dp.hide``` if the widget is hidden after the toggle call
+* ```dp.hide``` - if the widget is hidden after the toggle call
 
-* ```dp.show``` if the widget is show after the toggle call
+* ```dp.show``` - if the widget is show after the toggle call
 
 ----------------------
 
@@ -26,17 +26,29 @@ Shows or hides the widget
 
 Shows the widget
 
+#### Emits
+
+* ```dp.show``` - if the widget was hidden before that call
+
 ----------------------
 
 ### hide()
 
 Hides the widget
 
+#### Emits
+
+* ```dp.hide``` - if the widget was visible before that call
+
 ----------------------
 
 ### disable
 
-disables the input field the component is attached
+Disables the input field the component is attached by adding a ```disabled="true"``` attribute to it. If the widget was shown before that call it is hidden.
+
+#### Emits
+
+* ```dp.hide``` - if the widget was visible before that call
 
 ----------------------
 
