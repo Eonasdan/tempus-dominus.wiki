@@ -41,7 +41,7 @@ enables the input field the component is attached
 
 ### getDate()
 
-Return the components model current date, always a ```moment``` object or ```null``` if not set.
+Return the components model current date, a ```moment``` object or ```null``` if not set.
 
 ----------------------
 
@@ -114,7 +114,6 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 #### Emits
 
 * ```dp.change``` - if the new minDate is after currently selected moment
-
 
 ----------------------
 
