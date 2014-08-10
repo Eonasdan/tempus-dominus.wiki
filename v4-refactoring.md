@@ -20,5 +20,5 @@
 
 * Refactored set function to be included in the setValue function
 
-* Implemented #328, #432, #426, #402 
+* Implemented [#328](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/328), [#432](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/432), [#426](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/426)
  
