@@ -1,6 +1,6 @@
 ### Changes to v3 code
 
-* Define a public API and hide rest of functions, variables so that all configuration options can be changed dynamically (**completed**)
+* Define a [Public API](https://github.com/Eonasdan/bootstrap-datetimepicker/wiki/Public-API) and hide rest of functions, variables so that all configuration options can be changed dynamically (**completed**)
 
 * Refactor all UI click functions and put them as functions in the actions array private variable
 
