@@ -1,6 +1,6 @@
 ### Changes to v3 code
 
-* Define a public API and hide rest of functions, variables (not completed yet)
+* Define a public API and hide rest of functions, variables (almost complete) so that all configuration options can be changed dynamically
 
 * Refactor all UI click functions and put them as functions in the actions array private variable
 
@@ -12,11 +12,11 @@
 
 * Refactor all code that changes the picker.date to change it through the setValue function to allow one place for validation logic (min/max/weekdaysenabled etc) and also one place for emmiting dp.change events
 
-* Embedded #402 all data-date variables are more readable and also identically named with the ones in the configuration object
+* Embedded #402 all data-date-* variables are more readable and also match with the ones in the configuration object
 
-* The code includes all fixes up to v.3.0.3
+* The v4 code includes all fixes up to v.3.0.3
 
-* Added toggle functionality through the public API
+* Added toggle functionality to the public API
 
 * Refactored set function to be included in the setValue function
 
