@@ -94,13 +94,14 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 * ```change(e)``` - Listener function to track change events occuring on the ```input``` dom element the component is attached to
 
-* ```attachDatePickerEvents()``` - Attaches listeners on the components widget
+* ```attachDatePickerElementEvents()``` - Attaches listeners to the existing DOM elements the component is attached to. Called upon construction of each datetimepicker instance
 
-* ```detachDatePickerEvents()``` - Detaches listeners on the components widget
+* ```detachDatePickerElementEvents()``` - Detaches listeners from the DOM element the component is attached to. Called on ```destroy()```
 
-* ```attachDatePickerGlobalEvents()``` - Attach listeners on the DOM mainly for closing the widget when the user clicks outside it
+* ```attachDatePickerWidgetEvents()``` - Attaches listeners on the components widget. Called on ```show()```
 
-* ```detachDatePickerGlobalEvents()``` - Detach listeners from the DOM attached from ```attachDatePickerGlobalEvents()```
+* ```detachDatePickerWidgetEvents()``` - Detaches listeners on the components widget. Called on ```hide()```
+
 
 
 #### Model related
