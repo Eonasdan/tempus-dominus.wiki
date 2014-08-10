@@ -1,7 +1,7 @@
 # Minimal Requirements
 
-1. Jquery
-2. Momentjs
+1. jQuery
+2. Moment.js
 3. Bootstrap.js (transition and collapse are required if you're not using the full Bootstrap)
 4. Bootstrap Datepicker script
 5. Bootstrap CSS
