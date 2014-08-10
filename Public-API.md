@@ -70,7 +70,7 @@ Returns the component's model current date, a ```moment``` object or ```null``` 
 
 ### options()
 
-Returns the components current options object. Note that the changing the values of the returned object does not change the components actual configuration. ```Use options(options)``` to set the components options massively or the other methods for setting config options individually.
+Returns the components current options object. Note that the changing the values of the returned object does not change the components actual configuration. Use ```options(options)``` to set the components options massively or the other methods for setting config options individually.
 
 ----------------------
 
