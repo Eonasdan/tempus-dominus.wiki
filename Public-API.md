@@ -62,7 +62,13 @@ Enables the input element, the component is attached to, by removing ```disabled
 
 ----------------------
 
-### setDate(newDate)
+### date()
+
+Returns the component's model current date, a ```moment``` object or ```null``` if not set.
+
+----------------------
+
+### date(newDate)
 
 Takes a newDate ```string, Date, moment, null``` parameter and sets the components model current moment to it. Passing a ```null``` value unsets the components model current moment. Parsing of the newDate parameter is made using moment library with the ```options.format``` and ```options.useStrict``` components configuration.
 
@@ -78,13 +84,13 @@ Takes a newDate ```string, Date, moment, null``` parameter and sets the componen
 
 ----------------------
 
-### getDate()
+### format()
 
-Returns the component's model current date, a ```moment``` object or ```null``` if not set.
+Returns the component's ```options.format``` ```string```
 
 ----------------------
 
-### setFormat(format)
+### format(format)
 
 Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input strings either from the input element the component is attached to or the ```setDate()``` function.
 
@@ -92,13 +98,13 @@ Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```str
 
 ----------------------
 
-### getFormat()
+### disabledDates()
 
-Returns the component's ```options.format``` ```string```
+Returns an array with the currently set disabled dates on the component.
 
 ----------------------
 
-### setDisabledDates(dates)
+### disabledDates(dates)
 
 Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values and disallows the user to select those days. Setting this takes precedence over ```options.minDate```, ```options.maxDate``` configuration. Also calling this function removes the configuration of options.enabledDates if such exist.
 
@@ -106,13 +112,13 @@ Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values an
 
 ----------------------
 
-### getDisabledDates()
+### enabledDates()
 
-Returns an array with the currently set disabled dates on the component.
+Returns an array with the currently set enabled dates on the component.
 
 ----------------------
 
-### setEnabledDates(dates)
+### enabledDates(dates)
 
 Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values and allows the user to select only from those days. Setting this takes precedence over ```options.minDate```, ```options.maxDate``` configuration. Also calling this function removes the configuration of options.disabledDates if such exist.
 
@@ -120,13 +126,13 @@ Takes an ```[``` ```string``` or ```Date``` or ```moment``` ```]``` of values an
 
 ----------------------
 
-### getEnabledDates()
+### maxDate()
 
-Returns an array with the currently set enabled dates on the component.
+Returns the currently set moment of the ```options.maxDate``` or ```false``` if not set
 
 ----------------------
 
-### setMaxDate(maxDate)
+### maxDate(maxDate)
 
 Takes a maxDate ```string, Date, moment, boolean:false``` parameter and disallows the user to select a moment that is after that moment. If a ```boolean:false``` value is passed ```options.maxDate``` is cleared and there is no restriction to the maximum moment the user can select.
 
@@ -146,13 +152,13 @@ Takes a maxDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### getMaxDate()
+### minDate()
 
-Returns the currently set moment of the ```options.maxDate``` or ```false``` if not set
+Returns the currently set moment of the ```options.minDate``` or ```false``` if not set
 
 ----------------------
 
-### setMinDate(minDate)
+### minDate(minDate)
 
 Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallows the user to select a moment that is before that moment. If a ```boolean:false``` value is passed the ```options.minDate``` parameter is cleared and there is no restriction to the miminum moment the user can select. 
 
@@ -172,13 +178,13 @@ Takes a minDate ```string, Date, moment, boolean:false``` parameter and disallow
 
 ----------------------
 
-### getMinDate()
+### daysOfWeekDisabled()
 
-Returns the currently set moment of the ```options.minDate``` or ```false``` if not set
+Returns an array with the ```options.daysOfWeekDisabled``` configuration setting of the component.
 
 ----------------------
 
-### setDaysOfWeekDisabled(daysOfWeek)
+### daysOfWeekDisabled(daysOfWeek)
 
 Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user to select weekdays that exist in this array. This has lower priority over the ```options.minDate```, ```options.maxDate```, ```options.disabledDates``` and ```options.enabledDates``` configuration settings.
 
@@ -190,59 +196,53 @@ Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user t
 
 ----------------------
 
-### getDaysOfWeekDisabled()
-
-Returns an array with the ```options.daysOfWeekDisabled``` configuration setting of the component.
+### locale()
 
 ----------------------
 
-### getLanguage()
+### locale(newLocale)
 
 ----------------------
 
-### setLanguage(language)
+### pickDate()
 
 ----------------------
 
-### getPickDate()
+### pickDate(boolean)
 
 ----------------------
 
-### setPickDate(boolean)
+### pickTime()
 
 ----------------------
 
-### getPickTime()
+### pickTime(boolean)
 
 ----------------------
 
-### setPickTime(boolean)
+### useMinutes()
 
 ----------------------
 
-### getUseMinutes()
+### useMinutes(boolean)
 
 ----------------------
 
-### setUseMinutes(boolean)
+### useSeconds()
 
 ----------------------
 
-### getUseSeconds()
+### useSeconds(boolean)
 
 ----------------------
 
-### setUseSeconds(boolean)
-
-----------------------
-
-### getUseCurrent()
+### useCurrent()
 
 Returns a boolean or string with the ```options.useCurrent``` option configuration
 
 ----------------------
 
-### setUseCurrent(boolean or string)
+### useCurrent(boolean or string)
 
 Takes a ```boolean``` or ```string```. If a boolean true is passed and the components model moment is not set (either through ```setDate``` or through a valid value on the input element the component is attached to) then the first time the user opens the datetimepicker widget the value is initialized to the current moment of the action. If a false boolean is passed then no initialization happens on the input element. You can select the granularity on the initialized moment by passing one of the following strings (```'year', 'month', 'day', 'hour', 'minute'```) in the variable.
 
@@ -252,89 +252,89 @@ If for example you pass ```'day'``` to the ```setUseCurrent``` function and the 
 
 ----------------------
 
-### getMinuteStepping()
+### minuteStepping()
 
 ----------------------
 
-### setMinuteStepping(number)
+### minuteStepping(number)
 
 ----------------------
 
-### getShowToday()
+### showToday()
 
 ----------------------
 
-### setShowToday(showToday)
+### showToday(showToday)
 
 ----------------------
 
-### getCollapse()
+### collapse()
 
 ----------------------
 
-### setCollapse(collapse)
+### collapse(collapse)
 
 ----------------------
 
-### getDefaultDate()
+### defaultDate()
 
 ----------------------
 
-### setDefaultDate(defaultDate)
+### defaultDate(defaultDate)
 
 ----------------------
 
-### getIcons()
+### icons()
 
 ----------------------
 
-### setIcons(icons)
+### icons(icons)
 
 ----------------------
 
-### getUseStrict()
+### useStrict()
 
 ----------------------
 
-### setUseStrict(useStrict)
+### useStrict(useStrict)
 
 ----------------------
 
-### getDirection()
+### direction()
 
 ----------------------
 
-### setDirection(direction)
+### direction(direction)
 
 ----------------------
 
-### getSideBySide()
+### sideBySide()
 
 ----------------------
 
-### setSideBySide(sideBySide)
+### sideBySide(sideBySide)
 
 ----------------------
 
-### getWidgetParent()
+### widgetParent()
 
 ----------------------
 
-### setWidgetParent(widgetParent)
+### widgetParent(widgetParent)
 
 ----------------------
 
-### getMinViewMode()
+### minViewMode()
 
 ----------------------
 
-### setMinViewMode(newMinViewMode)
+### minViewMode(newMinViewMode)
 
 ----------------------
 
-### getViewMode()
+### viewMode()
 
 ----------------------
 
-### setViewMode(newViewMode)
+### viewMode(newViewMode)
 
