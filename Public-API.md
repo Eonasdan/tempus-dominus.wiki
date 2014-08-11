@@ -348,3 +348,10 @@ If for example you pass ```'day'``` to the ```setUseCurrent``` function and the 
 
 ### viewMode(newViewMode)
 
+----------------------
+
+### orientation()
+
+----------------------
+
+### orientation(orientation)
