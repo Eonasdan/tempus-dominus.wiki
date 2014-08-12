@@ -10,9 +10,13 @@
 
 * Replace previous - next buttons with configurable icons
 
+* change ```language``` option name to ```locale``` to be inline with moment naming
+
 * Refactor all code that changes the picker.date to change it through the setValue function to allow one place for validation logic (min/max/weekdaysenabled etc) and also one place for emmiting dp.change events
 
 * Embedded #402 all data-date-* variables are more readable and also match with the ones in the configuration object
+
+* added a second way to define options as data attributes. Instead of adding distinct data-date-* config options you can now also pass a data-date-options attribute containing an object just the same as the options object that ```element.datetimepicker``` constructor call takes
 
 * The v4 code includes all fixes up to v.3.0.3
 
