@@ -356,3 +356,16 @@ If for example you pass ```'day'``` to the ```setUseCurrent``` function and the 
 ----------------------
 
 ### orientation(orientation)
+
+----------------------
+
+### calendarWeeks()
+
+Returns a boolean with the current ```options.calendarWeeks``` option configuration
+
+----------------------
+
+### calendarWeeks(boolean)
+
+Takes a boolean variable to set if the week numbers will appear to the left on the days view
+
