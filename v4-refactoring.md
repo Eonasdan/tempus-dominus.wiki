@@ -16,7 +16,7 @@
 
 * Embedded #402 all data-date-* variables are more readable and also match with the ones in the configuration object
 
-* added a second way to define options as data attributes. Instead of adding distinct data-date-* config options you can now also pass a data-date-options attribute containing an object just the same as the options object that ```element.datetimepicker``` constructor call takes
+* added a second way to define options as data attributes. Instead of adding distinct ```data-date-*``` config options you can now also pass a ```data-date-options``` attribute containing an object just the same as the options object that ```element.datetimepicker``` constructor call takes
 
 * The v4 code includes all fixes up to v.3.0.3
 
