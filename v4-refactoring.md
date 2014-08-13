@@ -18,7 +18,7 @@
 
 * added a second way to define options as data attributes. Instead of adding distinct `data-date-*` config options you can now also pass a `data-date-options` attribute containing an object just the same as the options object that `element.datetimepicker` constructor call takes
 
-* The v4 code includes all fixes up to v.3.0.3
+* The v4 code includes all fixes up to v.3.0.3 + #389 
 
 * Added toggle functionality to the public API
 
