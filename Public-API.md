@@ -369,3 +369,27 @@ Returns a boolean with the current ```options.calendarWeeks``` option configurat
 
 Takes a boolean variable to set if the week numbers will appear to the left on the days view
 
+----------------------
+
+### showClear()
+
+Returns a boolean variable with the currently set `options.showClear` option.
+
+----------------------
+
+### showClear(boolean)
+
+Takes a boolean variable to set if the clear date button will appear on the widget
+
+----------------------
+
+### showTodayButton()
+
+Returns a boolean variable with the currently set `options.showTodayButton` option.
+
+----------------------
+
+### showTodayButton(boolean)
+
+Takes a boolean variable to set if the Today button will appear on the widget
+
