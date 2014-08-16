@@ -1,6 +1,8 @@
 ### Changes to v3 code
 
-* Define a [Public API](https://github.com/Eonasdan/bootstrap-datetimepicker/wiki/Public-API) and hide rest of functions, variables so that all configuration options can be changed dynamically (**completed**)
+* Defined a [Public API](https://github.com/Eonasdan/bootstrap-datetimepicker/wiki/Public-API) and hide rest of functions, variables so that all configuration options can be changed dynamically
+
+* `hide()`, `show()`, `toggle()`, `enable()`, `disable()` and the rest of setter functions now support chaining. ie `$('#id').data('DateTimePicker').format('DD-MM-YYYY').minDate(moment()).defaultDate(moment()).show()` works
 
 * Refactor all UI click functions and put them as functions in the actions array private variable
 
@@ -20,7 +22,7 @@
 
 * The v4 code includes all fixes up to v.3.1.0
 
-* Added toggle functionality to the public API
+* Added `toggle()` to the public API which toggles the visibility of the DateTimePicker
 
 * Refactored set function to be included in the setValue function
 
