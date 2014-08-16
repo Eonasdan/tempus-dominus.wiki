@@ -12,12 +12,13 @@
 
 * Changed `language` option name to `locale` to be inline with moment naming
 
-* Embedded #402 all data-date-* variables are more readable and also match with the ones in the configuration object
+* Implemented #402 all data-date-* variables are more readable and also match with the ones in the configuration object
+
+#### Added functionality
 
 * added a second way to define options as data attributes. Instead of adding distinct `data-date-*` config options you can now also pass a `data-date-options` attribute containing an object just the same as the options object that `element.datetimepicker` constructor call takes
 
-
-#### Added functionality
+* also added a `options()` public api function to get/set that takes an option object and applies it to the component in one call
 
 * Implemented [#130](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/130) by introducing a boolean `options.calendarWeeks` and `calendarWeeks()` api function
 
