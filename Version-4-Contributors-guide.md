@@ -13,7 +13,7 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 * ```options``` - Holds an object with the curently set options for the specific instance of the component. Don't directly change the properties of that object use the public API methods instead. DO NOT expose this object or its properties outside of the component.
 
-* `picker` - Reference pointer to the created instance
+* `picker` - Reference variable to the created instance `(this)`
 
 * `date` - Holds the moment object for the model value of the component. Please don't directly manipulate this variable unless you **REALLY** know what you are doing. Use `setValue()` function to set it. It handles all component logic for updating the model value
 
