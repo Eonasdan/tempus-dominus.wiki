@@ -15,7 +15,7 @@ The component uses on ```jQuery```, ```moment.js``` and ```bootstrap``` librarie
 
 * `picker` - Reference variable to the created instance `(this)`
 
-* `date` - Holds the moment object for the model value of the component. Please don't directly manipulate this variable unless you **REALLY** know what you are doing. Use `setValue()` function to set it. It handles all component logic for updating the model value
+* `date` - Holds the moment object for the model value of the component. **DON'T** directly change this variable unless you **REALLY** know what you are doing. Use `setValue()` function to set it. It handles all component logic for updating the model value and emitting all the appropriate events
 
 * `viewDate` - Holds the currently selected value that the user has selected through the widget. This is not the model value this is the view value. Changing this usually requires a subsequent call to `update()` function
 
