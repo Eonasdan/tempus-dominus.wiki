@@ -65,7 +65,7 @@ PM> Install-Package Bootstrap.v3.Datetimepicker.CSS
 Add the following to your `Gemfile`:
 ```ruby
 gem 'momentjs-rails', '>= 2.8.1'
-gem 'bootstrap3-datetimepicker-rails', '~> 3.0.2'
+gem 'bootstrap3-datetimepicker-rails', '~> 3.1.1'
 ```
 Read the rest of the install instructions @ 
 [TrevorS/bootstrap3-datetimepicker-rails](https://github.com/TrevorS/bootstrap3-datetimepicker-rails)
