@@ -105,7 +105,7 @@ Returns the component's ```options.format``` ```string```
 Takes a [moment.js](http://momentjs.com/docs/#/displaying/format/) format ```string``` and sets the components  ```options.format```. This is used for displaying and also for parsing input strings either from the input element the component is attached to or the ```setDate()``` function.
 The parameter can also be a ```boolean:false``` in which case the format is set to the locales ```L```, ```LT``` or ```L LT``` depending on the ```options.pickDate```, ```options.pickTime```.
 
-**Note:** this is also used to determine if the TimePicker sub component will display the hours in 12 or 24 format. (if 'a' exists in the passed string then a 12 hour mode is set)
+**Note:** this is also used to determine if the TimePicker sub component will display the hours in 12 or 24 format. (if 'a' or 'h' exists in the passed string then a 12 hour mode is set)
 
 ----------------------
 
