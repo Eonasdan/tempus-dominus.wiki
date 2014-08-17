@@ -313,9 +313,15 @@ If for example you pass ```'day'``` to the ```setUseCurrent``` function and the 
 
 ### direction()
 
+Returns the currently set `options.direction` string
+
 ----------------------
 
 ### direction(direction)
+
+Takes a string variable of `'auto', 'top', 'bottom'` which defines where the dropdown with the widget will appear relative to the input element the component is attached to.
+
+`'auto'` is the default value and it tries to place the dropdown on the bottom of the input element. If no room is available and there is room on the top of the input element it appears on top. The other two options will always show the dropdown either on 'top' or on the 'bottom' of the element.
 
 ----------------------
 
