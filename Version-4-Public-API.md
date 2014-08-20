@@ -215,38 +215,6 @@ Takes an ```[``` ```Number```:```0``` to ```6``` ```]``` and disallow the user t
 
 ----------------------
 
-### pickDate()
-
-----------------------
-
-### pickDate(boolean)
-
-----------------------
-
-### pickTime()
-
-----------------------
-
-### pickTime(boolean)
-
-----------------------
-
-### useMinutes()
-
-----------------------
-
-### useMinutes(boolean)
-
-----------------------
-
-### useSeconds()
-
-----------------------
-
-### useSeconds(boolean)
-
-----------------------
-
 ### useCurrent()
 
 Returns a boolean or string with the ```options.useCurrent``` option configuration
@@ -263,19 +231,11 @@ If for example you pass ```'day'``` to the ```setUseCurrent``` function and the 
 
 ----------------------
 
-### minuteStepping()
+### stepping()
 
 ----------------------
 
-### minuteStepping(number)
-
-----------------------
-
-### showToday()
-
-----------------------
-
-### showToday(showToday)
+### stepping(number)
 
 ----------------------
 
@@ -338,14 +298,6 @@ Takes a string variable of `'auto', 'top', 'bottom'` which defines where the dro
 ----------------------
 
 ### widgetParent(widgetParent)
-
-----------------------
-
-### minViewMode()
-
-----------------------
-
-### minViewMode(newMinViewMode)
 
 ----------------------
 
