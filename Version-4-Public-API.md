@@ -68,18 +68,6 @@ Returns the component's model current date, a ```moment``` object or ```null``` 
 
 ----------------------
 
-### options()
-
-Returns the components current options object. Note that the changing the values of the returned object does not change the components actual configuration. Use ```options(options)``` to set the components options massively or the other methods for setting config options individually.
-
-----------------------
-
-### options(options)
-
-Takes an object variable with option key:value properties and configures the component. Use this to update multiple options on the component.
-
-----------------------
-
 ### date(newDate)
 
 Takes a newDate ```string, Date, moment, null``` parameter and sets the components model current moment to it. Passing a ```null``` value unsets the components model current moment. Parsing of the newDate parameter is made using moment library with the ```options.format``` and ```options.useStrict``` components configuration.
@@ -91,6 +79,18 @@ Takes a newDate ```string, Date, moment, null``` parameter and sets the componen
 #### Emits
 
 * ```dp.change``` - In case ```newDate``` is different from current moment
+
+----------------------
+
+### options()
+
+Returns the components current options object. Note that the changing the values of the returned object does not change the components actual configuration. Use ```options(options)``` to set the components options massively or the other methods for setting config options individually.
+
+----------------------
+
+### options(options)
+
+Takes an object variable with option key:value properties and configures the component. Use this to update multiple options on the component.
 
 ----------------------
 
