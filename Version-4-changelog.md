@@ -39,7 +39,7 @@
 
 * Refactor all code that changes the picker.date to change it through the setValue function to allow one place for validation logic (min/max/weekdaysenabled etc) and also one place for emmiting dp.change events
 
-* The v4beta branch code includes all fixes up to v.3.1.0
+* The v4beta branch code includes all fixes up to v.3.1.2
 
 * Added `toggle()` to the public API which toggles the visibility of the DateTimePicker
 
