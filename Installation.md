@@ -6,6 +6,7 @@
 4. Bootstrap Datepicker script
 5. Bootstrap CSS
 6. Bootstrap Datepicker CSS
+7. Locales: Moment's locale files are [here](https://github.com/moment/moment/tree/develop/locale)
 
 #Installation Guides
 * [Bower](#bower-)
