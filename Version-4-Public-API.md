@@ -293,14 +293,6 @@ Takes a string variable of `'auto', 'top', 'bottom'` which defines where the dro
 
 ----------------------
 
-### widgetParent()
-
-----------------------
-
-### widgetParent(widgetParent)
-
-----------------------
-
 ### viewMode()
 
 ----------------------
