@@ -271,17 +271,17 @@ If for example you pass ```'day'``` to the ```setUseCurrent``` function and the 
 
 ----------------------
 
-### direction()
+### widgetPositioning()
 
-Returns the currently set `options.direction` string
+Returns the currently set `options.widgetPositioning` object containing two keys `horizontal` and `vertical`
 
 ----------------------
 
-### direction(direction)
+### widgetPositioning(positioningObject)
 
-Takes a string variable of `'auto', 'top', 'bottom'` which defines where the dropdown with the widget will appear relative to the input element the component is attached to.
+Takes an object parameter that can contain two keys `vertical` and `horizontal` each havin a value of `'auto', 'top', 'bottom'` for `vertical` and `'auto', 'left', 'right'` for `horizontal` which defines where the dropdown with the widget will appear relative to the input element the component is attached to.
 
-`'auto'` is the default value and it tries to place the dropdown on the bottom of the input element. If no room is available and there is room on the top of the input element it appears on top. The other two options will always show the dropdown either on 'top' or on the 'bottom' of the element.
+`'auto'` is the default value for both `horizontal` and `vertical` keys and it tries to automatically place the dropdown in a position that is visible to the user. Usually you should not override those options unless you have a special need in your layout.
 
 ----------------------
 
@@ -298,14 +298,6 @@ Takes a string variable of `'auto', 'top', 'bottom'` which defines where the dro
 ----------------------
 
 ### viewMode(newViewMode)
-
-----------------------
-
-### orientation()
-
-----------------------
-
-### orientation(orientation)
 
 ----------------------
 
