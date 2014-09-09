@@ -24,7 +24,9 @@
 
 * Implemented [#130](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/130) by introducing a boolean `options.calendarWeeks` and `calendarWeeks()` api function
 
-* Implemented [#328](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/328), [#432](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/432), [#426](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/426)
+* Implemented [#328](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/328), [#426](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/426)
+
+* Implemented [#432](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/432). Widget DOM element is now lazily added only when shown and removed from the document when hidden.
 
 * Implemented [#141](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/141) and [#283](https://github.com/Eonasdan/bootstrap-datetimepicker/issues/283)
 
