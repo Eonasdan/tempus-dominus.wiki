@@ -2,7 +2,7 @@
 
 #### Changes for using the component
 
-* Defined a [Public API](https://github.com/Eonasdan/bootstrap-datetimepicker/wiki/Public-API) and hidden rest of functions, variables so that all configuration options can be changed dynamically.
+* Defined a [Public API](https://github.com/Eonasdan/bootstrap-datetimepicker/wiki/Version-4-Public-API) and hidden rest of functions, variables so that all configuration options can be changed dynamically.
 
 * `set/getDate()` is now replaced with an overloaded `date()` function. Use it without a parameter to get the currently set date or with a parameter to set the date.
 
