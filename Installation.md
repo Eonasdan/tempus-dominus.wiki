@@ -79,7 +79,7 @@ Follow the link [here](https://gist.github.com/eugenekgn/f00c4d764430642dca4b)
 
 This widget has been package for the [Meteor.js](http://www.meteor.com/) platform, to install it use meteorite as follows:
 
-`$ mrt add bootstrap3-datetimepicker`
+`$ mrt add tsega:bootstrap3-datetimepicker`
 
 For more detail see the package page on [Atmosphere](http://atmospherejs.com/package/bootstrap3-datetimepicker)
 
