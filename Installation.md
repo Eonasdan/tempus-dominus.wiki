@@ -85,7 +85,7 @@ For more detail see the package page on [Atmosphere](http://atmospherejs.com/pac
 
 ## Manual
 
-### Accquire [jQuery](http://jquery.com)
+### Acquire [jQuery](http://jquery.com)
 ### Acquire  [Moment.js](https://github.com/moment/moment)
 ### Bootstrap 3 collapse and transition plugins
 Make sure to include *.JS files for plugins [collapse](http://getbootstrap.com/javascript/#collapse) and [transitions](http://getbootstrap.com/javascript/#transitions). They are included with [bootstrap in js/ directory](https://github.com/twbs/bootstrap/tree/master/js)
