@@ -38,8 +38,8 @@ That's all there is to it! Now all of your forms that use `datetime_select` or `
 ```erb
 <% form_for @post do |f| %>
 	<div class="form-group">
-		<label>Published</label>
-		<%= f.datetime_select :published %>
+		<label>Published At</label>
+		<%= f.datetime_select :published_at %>
 	</div>
 <% end %>
 ```
