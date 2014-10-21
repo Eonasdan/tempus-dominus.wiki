@@ -7,8 +7,6 @@ You can easily override the default rails form helpers (`date_select` and `datet
 module ActionView
   module Helpers
     class FormBuilder 
-      attr_accessor :output_buffer
-
       def date_select(method, options = {}, html_options = {})
         existing_date = @object.send(method) 
         formatted_date = existing_date.to_date.strftime("%F") if existing_date.present?
