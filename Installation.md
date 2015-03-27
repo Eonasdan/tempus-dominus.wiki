@@ -14,6 +14,7 @@
 * [Rails](#rails-)
 * [Angular](#angular-wrapper)
 * [Meteor.js](#meteorjs)
+* [Composer](#composer)
 * [Manual](#manual)
 
 ##[bower](http://bower.io) ![Bower version](https://badge.fury.io/bo/eonasdan-bootstrap-datetimepicker.png)
@@ -83,6 +84,12 @@ This widget has been package for the [Meteor.js](http://www.meteor.com/) platfor
 
 For more detail see the package page on [Atmosphere](http://atmospherejs.com/package/bootstrap3-datetimepicker)
 
+##[composer](https://getcomposer.org/)
+
+Run the following command:
+```
+composer require "eonasdan/bootstrap-datetimepicker": "dev-master"
+```
 ## Manual
 
 ### Acquire [jQuery](http://jquery.com)
